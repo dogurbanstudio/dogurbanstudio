@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dog Urban Studio Ploiesti</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f5f2;
+    color: #333;
+}
+header {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('https://images.unsplash.com/photo-1601758123927-196dba3f1f38');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+header h1 {
+    font-size: 42px;
+}
+header p {
+    font-size: 18px;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 30px;
+    background: #c2a36b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+.price {
+    font-weight: bold;
+    color: #c2a36b;
+}
+footer {
+    background: #2f2f2f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dog Urban Studio Ploiesti</h1>
+    <p>Cosmetica canina cu respect, rabdare si experienta</p>
+    <a class="btn" href="#contact">Programeaza-te</a>
+</header>
+
+<section>
+    <h2>De ce Dog Urban Studio?</h2>
+    <div class="cards">
+        <div class="card">Peste 10 ani experienta in grooming canin</div>
+        <div class="card">Lucram calm, fara graba si fara stres</div>
+        <div class="card">Preturi transparente, fara surprize</div>
+        <div class="card">Abonamente avantajoase pentru intretinere</div>
+    </div>
+</section>
+
+<section>
+    <h2>Servicii si preturi</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Pachet Basic</h3>
+            <p>Tuns + spalat</p>
+            <p class="price">150 – 200 lei</p>
+        </div>
+        <div class="card">
+            <h3>Standard Plus</h3>
+            <p>Tratament blana + parfum</p>
+            <p class="price">180 – 240 lei</p>
+        </div>
+        <div class="card">
+            <h3>Premium Spa</h3>
+            <p>Produse premium + styling personalizat</p>
+            <p class="price">230 – 300 lei</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Abonamente</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>6 saptamani</h3>
+            <p>-10% reducere</p>
+            <p class="price">de la 135 lei</p>
+        </div>
+        <div class="card">
+            <h3>8 saptamani</h3>
+            <p>-15% reducere</p>
+            <p class="price">de la 125 lei</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Politica programari</h2>
+    <div class="card">
+        <p>Lucram exclusiv pe baza de programare.</p>
+        <p>Anularile se fac cu minimum 24 de ore inainte.</p>
+        <p>Intarzierile mai mari de 15 minute pot duce la reprogramare.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p><strong>Telefon:</strong> 07XXXXXXXX</p>
+        <p><strong>Locatie:</strong> Ploiesti</p>
+        <p><strong>Program:</strong> Luni – Vineri</p>
+        <a class="btn" href="https://wa.me/40XXXXXXXXX">WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    <p>Dog Urban Studio Ploiesti</p>
+    <p>Grooming cu respect pentru animale</p>
+</footer>
+
+</body>
+</html>
